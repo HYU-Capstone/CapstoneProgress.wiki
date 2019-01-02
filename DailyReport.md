@@ -1,1 +1,1 @@
-* 2019.01.02(수)
+* <link='https://github.com/HYU-Capstone/CapstoneProgress/wiki/2019.01.02(%EC%88%98)'>2019.01.02(수)
